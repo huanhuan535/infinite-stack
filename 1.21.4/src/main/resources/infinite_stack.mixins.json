@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "cn.autoforged.infinite_stack.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "infinite_stack-refmap.json",
+  "mixins": [
+    "ItemStackMixin",
+    "ContainerMixin",
+    "ExtraCodecsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

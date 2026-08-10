@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "infinite_stack",
+  "version": "1.0.0",
+  "name": "无限堆叠",
+  "description": "将原版可堆叠物品的堆叠上限调整至 9999，完全一样的附魔书与药水也可堆叠至 9999。",
+  "authors": [
+    "439005659@qq.com"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cn.autoforged.infinite_stack.InfiniteStackMod"
+    ]
+  },
+  "mixins": [
+    "infinite_stack.mixins.json",
+    {
+      "config": "infinite_stack.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
